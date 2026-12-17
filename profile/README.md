@@ -10,6 +10,15 @@
   Starts as a self-built GSI, grows into a full device ROM.
 </p>
 
+## Screenshots
+
+| | |
+|---|---|
+| ![AshFall launcher](screenshots/home.png) | ![AshFall settings](screenshots/ashfall-settings.png) |
+| **Home:** the controller-first AshFall launcher | **AshFall settings:** handheld controls in one place |
+| ![Controller and Fusion](screenshots/controller.png) | ![Power presets](screenshots/power.png) |
+| **Controller:** test, calibrate and Fusion player slots | **Power:** CPU/GPU presets and stress tools |
+
 ## Repositories
 
 | Repository | What it is |
